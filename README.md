@@ -22,7 +22,7 @@
 ## Submitting Changes & Feedback (Version 2)
 Direct edits and pull requests to this repository are **not accepted** for Version 1.0.
 
-If an argument cracks, misses a blind spot, or lacks lived experience, submit your critique, correction, or proposed addition through the official Google Form *(link to be added here soon)*. Approved submissions will be reviewed by the author for inclusion in **Version 2**.
+If an argument cracks, misses a blind spot, or lacks lived experience, submit your critique, correction, or proposed addition through the official Google Form [Version 2 Submissions Form](https://docs.google.com/forms/d/e/1FAIpQLSdyqOzgAPGV8aKCbTDasPBKk5cOjdB-yY9mVhaGSArH8HahDQ/viewform?usp=publish-editor). Approved submissions will be reviewed by the author for inclusion in **Version 2**.
 
 ## Roadmap
 * **Volume I (v1.0):** Foundations, mind, ethics, systems, the abyss, hard limits, and Marcus Aurelius — *Released.*
